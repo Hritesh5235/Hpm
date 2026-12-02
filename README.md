@@ -8,3 +8,9 @@ A software system for managing hospital activities.
 - Medical record access
 - Patient management
 - Doctor management
+- ## Project Modules
+- Appointment Management
+- Doctor Availability
+- Medical Records
+- Patient Management
+- Doctor Management
